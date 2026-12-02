@@ -27,5 +27,5 @@ Me apasiona el desarrollo de software y estoy enfocado en construir aplicaciones
 
 ## 📊 Estadísticas
 
-![Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Salomon503&show_icons=true&theme=dark)
-![Lenguajes más usados](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Salomon503&layout=compact&theme=dark&hide_border=true&langs_count=8)
+![Perfil](./profile-summary-card-output/github_dark/0-profile-details.png)
+![Lenguajes más usados](./profile-summary-card-output/github_dark/2-most-commit-language.png)
